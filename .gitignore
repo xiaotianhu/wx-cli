@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Logs & Temp files
+*.log
+debug-*.log
+output-*.log
+
+# Project specific
+saved_files/*
+!saved_files/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
