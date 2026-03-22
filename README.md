@@ -53,7 +53,10 @@ npm start
 -   **长度限制**：由于微信单条消息长度限制，返回结果若超过 2000 字符会被截断。
 -   **ANSI 清理**：为了在微信端正常阅读，SDK 会自动过滤掉输出中的彩色代码。
 
+## 📸 运行预览
+
+<img src="assets/wxclaw.jpg" width="360" />
+
 ## 开源许可
 
 [MIT](LICENSE)
-\n## 📸 运行预览\n\n![运行预览](assets/wxclaw.jpg)
