@@ -56,3 +56,4 @@ npm start
 ## 开源许可
 
 [MIT](LICENSE)
+\n## 📸 运行预览\n\n![运行预览](assets/wxclaw.jpg)
